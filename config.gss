@@ -1,0 +1,23 @@
+top = {
+    table = {
+        s1 = "string",
+        f1 = 6.2,
+        b1 = true,
+    }
+    objects = {
+        ob1 = {
+            loc = {
+                top = 0.0,
+                left = 0.0,
+                show_frame = false,
+            }
+        }
+        ob2 = {
+            loc = {
+                top = 0.73,
+                left = 0.1,
+                show_frame = false,
+            }
+        }
+    }
+}
